@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+  <!-- ══ TRANG CHỦ TUYỂN SINH ══ -->
+  <url>
+    <loc>https://tuyensinh.daihoclongan.edu.vn/</loc>
+    <lastmod>2026-04-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- ══ HUB PAGES — 4 HỆ ĐÀO TẠO ══ -->
+  <url>
+    <loc>https://tuyensinh.daihoclongan.edu.vn/dai-hoc-chinh-quy/</loc>
+    <lastmod>2026-04-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://tuyensinh.daihoclongan.edu.vn/sau-dai-hoc/</loc>
+    <lastmod>2026-04-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://tuyensinh.daihoclongan.edu.vn/dao-tao-thuong-xuyen/</loc>
+    <lastmod>2026-04-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://tuyensinh.daihoclongan.edu.vn/dao-tao-tu-xa/</loc>
+    <lastmod>2026-04-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- ══ NGÀNH — ĐẠI HỌC CHÍNH QUY ══ -->
+  <url>
+    <loc>https://tuyensinh.daihoclongan.edu.vn/dai-hoc-chinh-quy/ke-toan/</loc>
+    <lastmod>2026-04-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://tuyensinh.daihoclongan.edu.vn/dai-hoc-chinh-quy/quan-tri-kinh-doanh/</loc>
+    <lastmod>2026-04-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://tuyensinh.daihoclongan.edu.vn/dai-hoc-chinh-quy/tai-chinh-ngan-hang/</loc>
+    <lastmod>2026-04-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://tuyensinh.daihoclongan.edu.vn/dai-hoc-chinh-quy/luat-kinh-te/</loc>
+    <lastmod>2026-04-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://tuyensinh.daihoclongan.edu.vn/dai-hoc-chinh-quy/cong-nghe-thong-tin/</loc>
+    <lastmod>2026-04-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://tuyensinh.daihoclongan.edu.vn/dai-hoc-chinh-quy/kinh-doanh-quoc-te/</loc>
+    <lastmod>2026-04-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tuyensinh.daihoclongan.edu.vn/dai-hoc-chinh-quy/ngon-ngu-anh/</loc>
+    <lastmod>2026-04-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tuyensinh.daihoclongan.edu.vn/dai-hoc-chinh-quy/du-lich/</loc>
+    <lastmod>2026-04-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tuyensinh.daihoclongan.edu.vn/dai-hoc-chinh-quy/kien-truc/</loc>
+    <lastmod>2026-04-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- ══ SAU ĐẠI HỌC ══ -->
+  <url>
+    <loc>https://tuyensinh.daihoclongan.edu.vn/sau-dai-hoc/quan-tri-kinh-doanh/</loc>
+    <lastmod>2026-04-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://tuyensinh.daihoclongan.edu.vn/sau-dai-hoc/ke-toan/</loc>
+    <lastmod>2026-04-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://tuyensinh.daihoclongan.edu.vn/sau-dai-hoc/luat-kinh-te/</loc>
+    <lastmod>2026-04-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+
+  <!-- ══ THƯỜNG XUYÊN ══ -->
+  <url>
+    <loc>https://tuyensinh.daihoclongan.edu.vn/dao-tao-thuong-xuyen/vlvh/</loc>
+    <lastmod>2026-04-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://tuyensinh.daihoclongan.edu.vn/dao-tao-thuong-xuyen/lien-thong/</loc>
+    <lastmod>2026-04-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://tuyensinh.daihoclongan.edu.vn/dao-tao-thuong-xuyen/van-bang-2/</loc>
+    <lastmod>2026-04-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+
+  <!-- ══ TỪ XA ══ -->
+  <url>
+    <loc>https://tuyensinh.daihoclongan.edu.vn/dao-tao-tu-xa/ke-toan/</loc>
+    <lastmod>2026-04-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tuyensinh.daihoclongan.edu.vn/dao-tao-tu-xa/quan-tri-kinh-doanh/</loc>
+    <lastmod>2026-04-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tuyensinh.daihoclongan.edu.vn/dao-tao-tu-xa/luat-kinh-te/</loc>
+    <lastmod>2026-04-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tuyensinh.daihoclongan.edu.vn/dao-tao-tu-xa/cong-nghe-thong-tin/</loc>
+    <lastmod>2026-04-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+</urlset>

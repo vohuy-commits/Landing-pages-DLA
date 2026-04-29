@@ -1,0 +1,39 @@
+{
+  "hero": {
+    "badges": [
+      {
+        "icon": "fa-clock",
+        "text": "Đào tạo chuẩn theo quy định"
+      },
+      {
+        "icon": "fa-medal",
+        "text": "Bằng cấp chính quy"
+      }
+    ],
+    "bgAlt": "Sinh viên ngành Ngôn ngữ Anh",
+    "bgImage": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=1920&q=80&fm=webp",
+    "breadcrumbs": [
+      {
+        "label": "Đại học Chính quy",
+        "url": "../"
+      },
+      {
+        "label": "Ngôn ngữ Anh",
+        "url": "#"
+      }
+    ],
+    "description": "Chương trình đào tạo ngành Ngôn ngữ Anh thuộc hệ Đại học Chính quy tại DLA. Cung cấp kiến thức nền tảng và chuyên sâu.",
+    "eyebrow": "Đại học Chính quy · Chuẩn Bộ GD&ĐT",
+    "titleHighlight": "Ngôn ngữ Anh",
+    "titleSuffix": "Khởi đầu vững chắc cho tương lai"
+  },
+  "newSections": {
+    "bangTinData": [],
+    "giangVienData": [],
+    "hocPhanData": []
+  },
+  "seo": {
+    "description": "Tuyển sinh ngành Ngôn ngữ Anh (Đại học Chính quy) tại DLA.",
+    "title": "Ngành Ngôn ngữ Anh | Đại học Chính quy | Tuyển sinh DLA"
+  }
+}

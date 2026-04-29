@@ -1,0 +1,39 @@
+{
+  "hero": {
+    "badges": [
+      {
+        "icon": "fa-clock",
+        "text": "Đào tạo chuẩn theo quy định"
+      },
+      {
+        "icon": "fa-medal",
+        "text": "Bằng cấp chính quy"
+      }
+    ],
+    "bgAlt": "Sinh viên ngành Kế toán",
+    "bgImage": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=1920&q=80&fm=webp",
+    "breadcrumbs": [
+      {
+        "label": "Đào tạo Từ xa",
+        "url": "../"
+      },
+      {
+        "label": "Kế toán",
+        "url": "#"
+      }
+    ],
+    "description": "Chương trình đào tạo ngành Kế toán thuộc hệ Đào tạo Từ xa tại DLA. Cung cấp kiến thức nền tảng và chuyên sâu.",
+    "eyebrow": "Đào tạo Từ xa · Chuẩn Bộ GD&ĐT",
+    "titleHighlight": "Kế toán",
+    "titleSuffix": "Khởi đầu vững chắc cho tương lai"
+  },
+  "newSections": {
+    "bangTinData": [],
+    "giangVienData": [],
+    "hocPhanData": []
+  },
+  "seo": {
+    "description": "Tuyển sinh ngành Kế toán (Đào tạo Từ xa) tại DLA.",
+    "title": "Ngành Kế toán | Đào tạo Từ xa | Tuyển sinh DLA"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "hero": {
+    "badges": [
+      {
+        "icon": "fa-clock",
+        "text": "Đào tạo chuẩn theo quy định"
+      },
+      {
+        "icon": "fa-medal",
+        "text": "Bằng cấp chính quy"
+      }
+    ],
+    "bgAlt": "Sinh viên ngành Quản trị kinh doanh",
+    "bgImage": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=1920&q=80&fm=webp",
+    "breadcrumbs": [
+      {
+        "label": "Sau Đại học",
+        "url": "../"
+      },
+      {
+        "label": "Quản trị kinh doanh",
+        "url": "#"
+      }
+    ],
+    "description": "Chương trình đào tạo ngành Quản trị kinh doanh thuộc hệ Sau Đại học tại DLA. Cung cấp kiến thức nền tảng và chuyên sâu.",
+    "eyebrow": "Sau Đại học · Chuẩn Bộ GD&ĐT",
+    "titleHighlight": "Quản trị kinh doanh",
+    "titleSuffix": "Khởi đầu vững chắc cho tương lai"
+  },
+  "newSections": {
+    "bangTinData": [],
+    "giangVienData": [],
+    "hocPhanData": []
+  },
+  "seo": {
+    "description": "Tuyển sinh ngành Quản trị kinh doanh (Sau Đại học) tại DLA.",
+    "title": "Ngành Quản trị kinh doanh | Sau Đại học | Tuyển sinh DLA"
+  }
+}

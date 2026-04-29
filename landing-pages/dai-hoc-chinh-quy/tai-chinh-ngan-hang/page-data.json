@@ -1,0 +1,39 @@
+{
+  "hero": {
+    "badges": [
+      {
+        "icon": "fa-clock",
+        "text": "Đào tạo chuẩn theo quy định"
+      },
+      {
+        "icon": "fa-medal",
+        "text": "Bằng cấp chính quy"
+      }
+    ],
+    "bgAlt": "Sinh viên ngành Tài chính ngân hàng",
+    "bgImage": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=1920&q=80&fm=webp",
+    "breadcrumbs": [
+      {
+        "label": "Đại học Chính quy",
+        "url": "../"
+      },
+      {
+        "label": "Tài chính ngân hàng",
+        "url": "#"
+      }
+    ],
+    "description": "Chương trình đào tạo ngành Tài chính ngân hàng thuộc hệ Đại học Chính quy tại DLA. Cung cấp kiến thức nền tảng và chuyên sâu.",
+    "eyebrow": "Đại học Chính quy · Chuẩn Bộ GD&ĐT",
+    "titleHighlight": "Tài chính ngân hàng",
+    "titleSuffix": "Khởi đầu vững chắc cho tương lai"
+  },
+  "newSections": {
+    "bangTinData": [],
+    "giangVienData": [],
+    "hocPhanData": []
+  },
+  "seo": {
+    "description": "Tuyển sinh ngành Tài chính ngân hàng (Đại học Chính quy) tại DLA.",
+    "title": "Ngành Tài chính ngân hàng | Đại học Chính quy | Tuyển sinh DLA"
+  }
+}

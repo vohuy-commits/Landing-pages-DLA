@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DLA Admin Portal</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body>
+    <div class="admin-layout">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>DLA CMS</h2>
+                <span class="badge">V4 Portal</span>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item active" data-target="view-list"><i class="fa fa-list"></i> Danh mục Ngành</a>
+                <a href="#" class="nav-item" data-target="view-leads"><i class="fa fa-users"></i> Quản lý Lead</a>
+                <a href="#"><i class="fa fa-bullhorn"></i> Thông báo</a>
+                <a href="#"><i class="fa fa-cog"></i> Cài đặt</a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="topbar">
+                <h1>Quản trị nội dung Tuyển sinh</h1>
+                <div class="topbar-actions">
+                    <button class="btn btn-primary" id="btn-build">
+                        <i class="fa fa-rocket"></i> Xuất bản (Build)
+                    </button>
+                </div>
+            </header>
+
+            <div class="content-wrapper" id="app">
+                <!-- Page List View -->
+                <div id="view-list">
+                    <div class="card">
+                        <div class="card-header">
+                            <h3>Chọn trang để chỉnh sửa</h3>
+                        </div>
+                        <div class="card-body">
+                            <div class="page-list" id="page-list">
+                                <div class="loading">Đang tải danh sách trang...</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Page Edit View -->
+                <div id="view-edit" style="display: none;">
+                    <div class="actions-bar">
+                        <button class="btn btn-secondary" id="btn-back">
+                            <i class="fa fa-arrow-left"></i> Quay lại
+                        </button>
+                        <h3 id="edit-title">Chỉnh sửa trang</h3>
+                        <button class="btn btn-success" id="btn-save">
+                            <i class="fa fa-save"></i> Lưu lại
+                        </button>
+                    </div>
+
+                    <div class="editor-container" id="editor-container">
+                        <!-- JSON Editor will be built here -->
+                        <textarea id="json-editor" class="code-editor" style="width: 100%; height: 500px; font-family: monospace; padding: 10px;"></textarea>
+                    </div>
+                </div>
+
+                <!-- Lead Management View -->
+                <div id="view-leads" style="display: none;">
+                    <div class="card">
+                        <div class="card-header" style="display:flex; justify-content:space-between; align-items:center;">
+                            <h3>Danh sách Khách hàng tiềm năng (Leads)</h3>
+                            <button class="btn btn-success" id="btn-export-excel"><i class="fa fa-download"></i> Xuất Excel</button>
+                        </div>
+                        <div class="card-body" style="overflow-x:auto;">
+                            <table class="table" id="leads-table" style="width:100%; border-collapse: collapse; text-align: left;">
+                                <thead>
+                                    <tr>
+                                        <th style="border-bottom:2px solid #ddd; padding:10px;">Họ Tên</th>
+                                        <th style="border-bottom:2px solid #ddd; padding:10px;">Điện Thoại</th>
+                                        <th style="border-bottom:2px solid #ddd; padding:10px;">Email</th>
+                                        <th style="border-bottom:2px solid #ddd; padding:10px;">Ngành ĐK</th>
+                                        <th style="border-bottom:2px solid #ddd; padding:10px;">Nguồn (Source)</th>
+                                        <th style="border-bottom:2px solid #ddd; padding:10px;">Thời gian</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <!-- Rows will be injected here -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">Thành công!</div>
+
+    <script src="/js/admin.js"></script>
+</body>
+</html>

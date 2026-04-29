@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://tuyensinh.daihoclongan.edu.vn/sitemap.xml
+
+# Block shared assets from indexing (not needed in SERP)
+Disallow: /_shared/
+Disallow: /assets/
+
+# Allow all landing pages
+Allow: /dai-hoc-chinh-quy/
+Allow: /sau-dai-hoc/
+Allow: /dao-tao-thuong-xuyen/
+Allow: /dao-tao-tu-xa/
+
+# Crawl delay (be gentle to server)
+Crawl-delay: 1

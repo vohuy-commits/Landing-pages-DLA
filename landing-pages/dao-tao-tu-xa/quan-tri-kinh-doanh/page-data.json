@@ -1,0 +1,39 @@
+{
+  "hero": {
+    "badges": [
+      {
+        "icon": "fa-clock",
+        "text": "Đào tạo chuẩn theo quy định"
+      },
+      {
+        "icon": "fa-medal",
+        "text": "Bằng cấp chính quy"
+      }
+    ],
+    "bgAlt": "Sinh viên ngành Quản trị kinh doanh",
+    "bgImage": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=1920&q=80&fm=webp",
+    "breadcrumbs": [
+      {
+        "label": "Đào tạo Từ xa",
+        "url": "../"
+      },
+      {
+        "label": "Quản trị kinh doanh",
+        "url": "#"
+      }
+    ],
+    "description": "Chương trình đào tạo ngành Quản trị kinh doanh thuộc hệ Đào tạo Từ xa tại DLA. Cung cấp kiến thức nền tảng và chuyên sâu.",
+    "eyebrow": "Đào tạo Từ xa · Chuẩn Bộ GD&ĐT",
+    "titleHighlight": "Quản trị kinh doanh",
+    "titleSuffix": "Khởi đầu vững chắc cho tương lai"
+  },
+  "newSections": {
+    "bangTinData": [],
+    "giangVienData": [],
+    "hocPhanData": []
+  },
+  "seo": {
+    "description": "Tuyển sinh ngành Quản trị kinh doanh (Đào tạo Từ xa) tại DLA.",
+    "title": "Ngành Quản trị kinh doanh | Đào tạo Từ xa | Tuyển sinh DLA"
+  }
+}

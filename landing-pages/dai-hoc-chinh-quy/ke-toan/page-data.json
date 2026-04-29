@@ -1,0 +1,102 @@
+{
+  "hero": {
+    "badges": [
+      {
+        "icon": "fa-clock",
+        "text": "4 năm đào tạo (Edited)"
+      },
+      {
+        "icon": "fa-medal",
+        "text": "Học bổng đến 100%"
+      },
+      {
+        "icon": "fa-briefcase",
+        "text": "90%+ có việc làm"
+      },
+      {
+        "icon": "fa-certificate",
+        "text": "Bộ GD&ĐT công nhận"
+      }
+    ],
+    "bgAlt": "Sinh viên ngành Kế Toán thực hành phần mềm kế toán",
+    "bgImage": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1920&q=80&fm=webp",
+    "breadcrumbs": [
+      {
+        "label": "Đại học Chính Quy",
+        "url": "../"
+      },
+      {
+        "label": "Kế Toán",
+        "url": "#"
+      }
+    ],
+    "description": "Chương trình 4 năm kết hợp lý thuyết nền tảng và thực hành phần mềm thực tế. Tỷ lệ sinh viên có việc làm sau tốt nghiệp đạt <strong>90%+</strong>.",
+    "eyebrow": "Đại học Chính Quy · Mã ngành 7340301 · Chuẩn Bộ GD&ĐT",
+    "titleHighlight": "Kế Toán",
+    "titleSuffix": "Nghề nghiệp ổn định, cơ hội<br>thăng tiến rộng mở tại DLA"
+  },
+  "newSections": {
+    "bangTinData": [
+      {
+        "date": "10/05/2026",
+        "desc": "Toàn bộ sinh viên DLA sẽ được cấp tài khoản MISA theo gói giáo dục chuyên sâu.",
+        "link": "#",
+        "title": "Khoa Kế Toán DLA ký kết hợp tác với MISA"
+      },
+      {
+        "date": "20/04/2026",
+        "desc": "Nhận hồ sơ đến hết 31/05 dành cho Phương thức xét tuyển theo kết quả học tập THPT.",
+        "link": "#",
+        "title": "Thông báo xét tuyển học bạ Đợt 2"
+      },
+      {
+        "date": "15/03/2026",
+        "desc": "Hơn 50 doanh nghiệp trên địa bàn Tỉnh Long An đến phỏng vấn trực tiếp tại trường.",
+        "link": "#",
+        "title": "Ngày hội việc làm Sinh viên Kế Toán DLA"
+      }
+    ],
+    "giangVienData": [
+      {
+        "avatar": "https://randomuser.me/api/portraits/women/68.jpg",
+        "desc": "15 năm kinh nghiệm làm việc tập đoàn và đại học.",
+        "name": "TS. Lê Thị A",
+        "role": "Trưởng Khoa Kế Toán"
+      },
+      {
+        "avatar": "https://randomuser.me/api/portraits/men/32.jpg",
+        "desc": "Chuyên gia về thuế và kiểm toán doanh nghiệp.",
+        "name": "ThS. Nguyễn Văn B",
+        "role": "Kế toán trưởng / Giảng viên thực hành"
+      },
+      {
+        "avatar": "https://randomuser.me/api/portraits/women/44.jpg",
+        "desc": "Cựu nhân viên Big4 với kinh nghiệm thực chiến.",
+        "name": "ThS. Vũ Thị C",
+        "role": "Giảng viên Kiểm Toán"
+      }
+    ],
+    "hocPhanData": [
+      {
+        "desc": "Học cách thiết lập hệ thống kế toán, lập chứng từ, ghi sổ và lập báo cáo tài chính tuân thủ chuẩn mực kế toán Việt Nam (VAS) và quốc tế (IFRS).",
+        "name": "Kế toán tài chính"
+      },
+      {
+        "desc": "Thực hành trọn vẹn nghiệp vụ doanh nghiệp quy mô vừa và lớn trên các phần mềm phổ biến như MISA, Fast Accounting...",
+        "name": "Thực hành phần mềm Kế toán"
+      },
+      {
+        "desc": "Nắm bắt được các luật thuế hiện hành, biết cách tính toán số thuế phải nộp, cách kê khai thuế GTGT, TNCN, TNDN trên HTKK.",
+        "name": "Kế toán Thuế"
+      },
+      {
+        "desc": "Tìm hiểu quy trình, bộ máy và cách chuẩn bị hồ sơ từ góc nhìn của doanh nghiệp khi có đoàn kiểm toán độc lập làm việc.",
+        "name": "Kiểm toán cơ bản"
+      }
+    ]
+  },
+  "seo": {
+    "description": "Học Kế Toán tại DLA Long An: 4 năm, 90%+ có việc làm, học bổng đến 100% học phí. Xét học bạ THPT và thi THPTQG. Đăng ký tuyển sinh 2026 ngay!",
+    "title": "Ngành Kế Toán – ĐH Kinh Tế Công Nghiệp Long An | Tuyển Sinh 2026"
+  }
+}
